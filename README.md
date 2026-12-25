@@ -1,18 +1,14 @@
-# Hi, I'm Prabhav 👋
+Hi, I'm Prabhav
 
-CS + EE at Rutgers (class of 2029). I build hardware, simulate it, and check the simulation against the real thing, with machine learning wherever it helps.
+First-year at Rutgers, CS + Electrical Engineering. I build projects where software meets something physical: airflow, circuits, flight.
 
-🌐 **Portfolio:** [prabhavnair.github.io](https://prabhavnair.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/prabhavnair) · ✉️ pnair0708@gmail.com
+Project	What it is	Result
+benchtop-wind-tunnel	3D-printed suction wind tunnel with ESP32 fan control, modeled in SimScale CFD with a 1:65 scale car	6.4M-cell k-ω SST model; parts printed, assembly next
+aero-surrogate	Neural network that predicts airfoil lift and drag, trained on XFoil, plus an LLM agent that calls it as a tool	Lift R² 0.997, drag R² 0.922 on 60 unseen airfoils
+Parkingsons_UPDRS1_Forecast	Forecasts a patient's next UPDRS Part I score from visit history	R² 0.64 on 50 held-out patients, after fixing data leakage
 
-## Projects
+In progress: reusable high-power rocket with active airbrakes and GPS-guided parafoil recovery · STAR CubeSat (electrical + flight software)
 
-| Project | What it is | Status |
-|---|---|---|
-| [Parkinson's UPDRS-I Predictor](https://github.com/PrabhavNair/Parkingsons_UPDRS1_Forecast) | XGBoost + Streamlit; found and fixed data leakage, R² 0.64 on 50 held-out patients | ✅ Done |
-| Benchtop wind tunnel | 3D-printed suction tunnel, ESP32 fan control, full CFD model with a scale car | 🛠️ Repo coming |
-| Aero surrogate | Neural network predicting airfoil lift/drag from XFoil data, plus an LLM agent | 🛠️ Repo coming |
-| Reusable rocket | Active airbrakes + GPS-guided parafoil recovery | 🚀 Building (through June 2027) |
-| STAR CubeSat | Rutgers satellite team, electrical + flight software | 🛰️ Ongoing |
+Tools: Python, PyTorch, scikit-learn, C++ (Arduino/ESP32), SolidWorks, SimScale, Git
 
-## Tools
-Python · XGBoost · scikit-learn · Streamlit · SolidWorks · SimScale CFD · ESP32 / Arduino · MATLAB / Simulink · Git
+Portfolio · LinkedIn · pnair0708@gmail.com
