@@ -10,6 +10,6 @@ First-year at Rutgers, CS + Electrical Engineering. I build projects where softw
 
 **In progress:** reusable high-power rocket with active airbrakes and GPS-guided parafoil recovery · STAR CubeSat (electrical + flight software)
 
-**Tools:** Python, PyTorch, scikit-learn, C++ (Arduino/ESP32), SolidWorks, SimScale, Git
+**Tools:** Python, PyTorch, XGBoost, scikit-learn, C++ (Arduino/ESP32), SolidWorks, SimScale, Git
 
 [Portfolio](https://prabhavnair.github.io) · [LinkedIn](https://www.linkedin.com/in/prabhavnair) · pnair0708@gmail.com
